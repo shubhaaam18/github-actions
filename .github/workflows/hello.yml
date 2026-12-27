@@ -11,3 +11,10 @@ jobs:
    steps:
     - name: Say hello
       run: echo "Hello World"
+
+  repo-name:
+    runs-on: ubuntu-latest
+
+    steps:
+     - name: Show Repository name
+       run: echo "The Repo Name is ${{ github.event.repository.name}}"
